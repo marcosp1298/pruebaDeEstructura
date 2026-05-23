@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <h1 id="hola">Hola Mundo</h1>
+    <p>Esta es una página de prueba.</p>
+    <p id="lr">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eligendi qui fuga consectetur natus aliquam ipsum dicta voluptate recusandae rerum eveniet sint obcaecati cum saepe ipsa expedita, magni accusantium ratione dignissimos!</p>
+    <p id="element1"></p>
+    <p id="element2"></p>
+    
+    <p id="elemento1">1</p>
+    <p id="elemento2">2</p>
+
+    <div id="elem">A blinking element</div>
+    <script>
+        let elemento1 = document.getElementById("elemento1");
+        let elemento2 = document.getElementById("elemento2");
+        let elem1 = parseInt(document.getElementById("elemento1").textContent);
+        let elem2 = parseInt(document.getElementById("elemento2").textContent);
+
+        let suma = parseInt(elemento1.textContent) + parseInt(elemento2.textContent);
+        alert("La suma es: " + suma);
+       
+        let e1= document.getElementById("element1");
+        let e2= document.getElementById("element2");
+        let name = prompt("Ingrese su nombre", "<b>Winnie-the-Pooh!</b>");
+
+        e1.innerHTML= name;
+        e2.textContent = name;
+
+        setInterval(() => elem.hidden = !elem.hidden, 1000); //1000 milliseconds = 1 second
+       
+
+       
+    </script>
+</body>
+</html>

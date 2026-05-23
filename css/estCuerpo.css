@@ -1,0 +1,64 @@
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.containercuerpo{
+    border: #d43131;
+    margin: 0px 20px 10px 20px; ;
+    background-color:rgb(80, 112, 32)w;
+}
+
+.carrusel{
+    
+    border: 2px solid #d43131;
+}
+.stats-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+            margin-bottom: 20px;
+        }
+
+        .stats-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .stats-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .stats-card h3 {
+            color: #424242;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .stats-card .value {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #2e7d32;
+        }
+
+        .stats-card .trend {
+            font-size: 0.85rem;
+            color: #4caf50;
+            font-weight: 600;
+        }
+
+        .bg-green { background: linear-gradient(135deg, #a5d6a7, #81c784); }
+        .bg-blue { background: linear-gradient(135deg, #90caf9, #64b5f6); }
+        .bg-orange { background: linear-gradient(135deg, #ffcc80, #ffb74d); }
+        .bg-purple { background: linear-gradient(135deg, #ce93d8, #ba68c8); }
